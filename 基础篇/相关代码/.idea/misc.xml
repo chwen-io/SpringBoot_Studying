@@ -5,6 +5,10 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/01_01_quickstart/pom.xml" />
+        <option value="$PROJECT_DIR$/04_JUnit/pom.xml" />
+        <option value="$PROJECT_DIR$/05_MyBatis/pom.xml" />
+        <option value="$PROJECT_DIR$/06_MyBatis-Plus/pom.xml" />
+        <option value="$PROJECT_DIR$/08_ssmp/pom.xml" />
       </list>
     </option>
   </component>

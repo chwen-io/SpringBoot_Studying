@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/04_JUnit/04_JUnit.iml" filepath="$PROJECT_DIR$/04_JUnit/04_JUnit.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/相关代码.iml" filepath="$PROJECT_DIR$/.idea/相关代码.iml" />
     </modules>
   </component>

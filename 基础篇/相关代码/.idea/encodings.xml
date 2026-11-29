@@ -2,5 +2,9 @@
 <project version="4">
   <component name="Encoding">
     <file url="file://$PROJECT_DIR$/01_01_quickstart/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/04_JUnit/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/05_MyBatis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/06_MyBatis-Plus/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/08_ssmp/src/main/java" charset="UTF-8" />
   </component>
 </project>

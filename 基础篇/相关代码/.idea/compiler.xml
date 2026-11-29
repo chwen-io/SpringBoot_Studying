@@ -2,10 +2,15 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
       <profile name="Maven default annotation processors profile" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="04_JUnit" />
+        <module name="05_MyBatis" />
+        <module name="06_MyBatis-Plus" />
+        <module name="08_ssmp" />
         <module name="01_01_quickstart" />
       </profile>
     </annotationProcessing>
@@ -13,6 +18,10 @@
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="01_01_quickstart" options="-parameters" />
+      <module name="04_JUnit" options="-parameters" />
+      <module name="05_MyBatis" options="-parameters" />
+      <module name="06_MyBatis-Plus" options="-parameters" />
+      <module name="08_ssmp" options="-parameters" />
     </option>
   </component>
 </project>
