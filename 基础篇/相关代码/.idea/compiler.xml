@@ -10,8 +10,16 @@
         <module name="04_JUnit" />
         <module name="05_MyBatis" />
         <module name="06_MyBatis-Plus" />
-        <module name="08_ssmp" />
         <module name="01_01_quickstart" />
+      </profile>
+      <profile name="Annotation profile for 08_ssmp" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="D:/Maven/apache-maven-3.10.0-bin/apache-maven-3.10.0/mvn_repo/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="08_ssmp" />
       </profile>
     </annotationProcessing>
   </component>

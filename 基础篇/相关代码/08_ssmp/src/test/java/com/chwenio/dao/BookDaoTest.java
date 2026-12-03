@@ -1,5 +1,7 @@
 package com.chwenio.dao;
 
+import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.chwenio.doMain.Book;
@@ -53,4 +55,18 @@ public class BookDaoTest {
         bookDao.selectPage(page,null);
     }
 
+    @Test
+    void testGetBy(){
+        QueryWrapper<Book> queryWrapper = new QueryWrapper<>();
+        queryWrapper.like("name","Spring");
+        bookDao.selectList(queryWrapper);
+    }
+
+    @Test
+    void testGetByLambda(){
+        String name = "Spring";
+        LambdaQueryWrapper<Book> lqw = new LambdaQueryWrapper<>();
+        lqw.like(name!=null,Book::getName,name);
+        bookDao.selectList(lqw);
+    }
 }
