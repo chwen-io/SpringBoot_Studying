@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="12_hot_deploy" />
+        <module name="17_mongodb" />
+        <module name="13_configuration" />
+        <module name="16_redis" />
+      </profile>
+      <profile name="Annotation profile for 14_test" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="D:/Maven/apache-maven-3.10.0-bin/apache-maven-3.10.0/mvn_repo/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+          <entry name="D:/Maven/apache-maven-3.10.0-bin/apache-maven-3.10.0/mvn_repo/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="14_test" />
+        <module name="springboot_12_hot_deploy" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="18_ES" target="25" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="13_configuration" options="-parameters" />
+      <module name="14_test" options="-parameters" />
+      <module name="16_redis" options="-parameters" />
+      <module name="17_mongodb" options="-parameters" />
+      <module name="18_ES" options="-parameters" />
+      <module name="springboot_12_hot_deploy" options="-parameters" />
+    </option>
+  </component>
+</project>

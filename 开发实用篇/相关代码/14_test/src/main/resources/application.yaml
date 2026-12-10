@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: 14_test
+  datasource:
+  druid:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/SpringBoot?serverTimezone=Asia/Shanghai
+    username: root
+    password: 123456
+server:
+  port: 80
+
+
+mybatis-plus:
+  global-config:
+    db-config:
+      #所有表的前缀
+      table-prefix: tbl_
+      #id使用数据库的“自增模式”
+      id-type: auto
+  configuration:
+    #标准输出：把日志输出到控制台上
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+test:
+  prop: 111

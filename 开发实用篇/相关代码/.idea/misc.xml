@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/12_hot_deploy/pom.xml" />
+        <option value="$PROJECT_DIR$/13_configuration/pom.xml" />
+        <option value="$PROJECT_DIR$/14_test/pom.xml" />
+        <option value="$PROJECT_DIR$/16_redis/pom.xml" />
+        <option value="$PROJECT_DIR$/17_mongodb/pom.xml" />
+        <option value="$PROJECT_DIR$/18_ES/pom.xml" />
+      </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/18_ES/pom.xml" />
+      </set>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" project-jdk-name="25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

@@ -1,0 +1,9 @@
+com\chwenio\dao\BookDao.class
+com\chwenio\service\impl\BookServiceImpl.class
+com\chwenio\controller\utils\ProjectExceptionAdvice.class
+com\chwenio\SSMPApplication.class
+com\chwenio\domain\Book.class
+com\chwenio\config\MPConfig.class
+com\chwenio\service\IBookService.class
+com\chwenio\controller\BookController.class
+com\chwenio\controller\utils\R.class
